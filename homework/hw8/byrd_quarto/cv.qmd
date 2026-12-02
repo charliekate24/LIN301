@@ -1,0 +1,28 @@
+---
+title: "Curriculum Vitae"
+---
+
+## Education
+
+- **University of Kentucky**, Lexington, Kentucky
+- Major: Linguistics and Pre-CSD
+- Freshman, Fall 2026 
+- Career goal: Speech-Language Pathology 
+
+## Experience
+
+### Academic Research
+
+- Conducting a research project comparing word length and utterances between a late talker and a typically developing child.
+- Working wiht language data to better understand childhood language development. 
+- Learning how to collect, organize, and analyze linguistics data.
+
+## Skills
+
+- Basic Python programming
+- Linguistics data analysis
+- HTML and CSS
+- Quarto and GitHub
+- Research and communication
+
+

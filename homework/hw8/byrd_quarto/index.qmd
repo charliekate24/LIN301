@@ -1,0 +1,49 @@
+---
+title: "Charlie McNeece"
+---
+
+<!-- ::: Profile layout adapted from Dr. Byrd's HW 8 template -->
+
+::: {.profile}
+![A photo of Charlie McNeece](charlie.jpg)
+
+::: {}
+**Linguistics and Pre-CSD Student**\
+[University of Kentcuky](https://www.uky.edu/)
+
+I am freshman majoring in Linguistics with an interest in speech-language pathology. 
+:::
+:::
+
+## About Me
+
+I am currently studying linguistics at the University of Kentucky. I am interested in how children develop language and how speech-language pathologists help people with communication disorders. 
+
+My goal is to pursue a career in speech-language pathology and work with children who have speech and language difficulties. 
+
+## Academic Interests
+
+<!-- Card layout adapted from Dr. Byrd's website -->
+
+::: {.cards}
+::: {.card}
+### Language Development
+I am interested in how children learn langauge and develop communication skills.
+:::
+
+::: {.card}
+### Speech-Language Pathology
+I want to learn more about speech and language disorders and how they are treated.
+:::
+
+::: {.card}
+### Research 
+My current research project compares word length and utterances between a late talker and a typically developing child.
+:::
+:::
+
+## Contact
+
+- Office: University of Kentucky
+- Email: [Ckmc233@uky.edu](mailto:Ckmc233@uky.edu)
+- My full website: [charliekate24.github.io](https://charliekate24.github.io)

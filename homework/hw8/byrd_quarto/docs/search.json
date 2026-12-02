@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Does a typically developing child use a greater variety of words and longer utterances than a late talker of the same age?\n\n\n\nFor my project, I am comparing the language of two 30-month-old children. One child is a late talker, and the other is typically developing. My original dataset contains 600 rows. I used Python to seperate the Children’s speech from the interviewer’s speech.\n\n\n\nI counted the number of different words each child used and calculated their average number of words per utterance.\n\n\n\n\n\n\n\n\nMeasurement\nLate Talker\nTypically Developing Child\n\n\n\n\nAge in months\n30\n30\n\n\nNumber of Utterances\n143\n125\n\n\nDifferent Words\n78\n138\n\n\nAverage Words per Utterance\n2.17\n3.78\n\n\n\nThe typically developing child used more different words and longer utterances than the late talker. These results matched what I expected before starting my analysis.\n\nOne limitation of my research is that I only compared two children. The results may not be the same for other children. In the future, I would like to include more children in my research."
+  },
+  {
+    "objectID": "research.html#current-project-language-development-in-children",
+    "href": "research.html#current-project-language-development-in-children",
+    "title": "Research",
+    "section": "",
+    "text": "Does a typically developing child use a greater variety of words and longer utterances than a late talker of the same age?\n\n\n\nFor my project, I am comparing the language of two 30-month-old children. One child is a late talker, and the other is typically developing. My original dataset contains 600 rows. I used Python to seperate the Children’s speech from the interviewer’s speech.\n\n\n\nI counted the number of different words each child used and calculated their average number of words per utterance.\n\n\n\n\n\n\n\n\nMeasurement\nLate Talker\nTypically Developing Child\n\n\n\n\nAge in months\n30\n30\n\n\nNumber of Utterances\n143\n125\n\n\nDifferent Words\n78\n138\n\n\nAverage Words per Utterance\n2.17\n3.78\n\n\n\nThe typically developing child used more different words and longer utterances than the late talker. These results matched what I expected before starting my analysis.\n\nOne limitation of my research is that I only compared two children. The results may not be the same for other children. In the future, I would like to include more children in my research."
+  },
+  {
+    "objectID": "research.html#research-visualizations",
+    "href": "research.html#research-visualizations",
+    "title": "Research",
+    "section": "Research Visualizations",
+    "text": "Research Visualizations\n\n\n\nVocabulary Comparison\n\n\n\n\n\nAverage Utterance Length Comparison"
+  },
+  {
+    "objectID": "research.html#methods",
+    "href": "research.html#methods",
+    "title": "Research",
+    "section": "Methods",
+    "text": "Methods\n\nTools: Python, Pandas, Matplotlib\nVocabulary Comparison\nAverage Utterance Length\nData Visualization"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "University of Kentucky, Lexington, Kentucky\nMajor: Linguistics and Pre-CSD\nFreshman, Fall 2026\nCareer goal: Speech-Language Pathology"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "University of Kentucky, Lexington, Kentucky\nMajor: Linguistics and Pre-CSD\nFreshman, Fall 2026\nCareer goal: Speech-Language Pathology"
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "Curriculum Vitae",
+    "section": "Experience",
+    "text": "Experience\n\nAcademic Research\n\nConducting a research project comparing word length and utterances between a late talker and a typically developing child.\nWorking wiht language data to better understand childhood language development.\nLearning how to collect, organize, and analyze linguistics data."
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "Curriculum Vitae",
+    "section": "Skills",
+    "text": "Skills\n\nBasic Python programming\nLinguistics data analysis\nHTML and CSS\nQuarto and GitHub\nResearch and communication"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Charlie McNeece",
+    "section": "",
+    "text": "A photo of Charlie McNeece\n\n\n\nLinguistics and Pre-CSD Student\nUniversity of Kentcuky\nI am freshman majoring in Linguistics with an interest in speech-language pathology."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Charlie McNeece",
+    "section": "About Me",
+    "text": "About Me\nI am currently studying linguistics at the University of Kentucky. I am interested in how children develop language and how speech-language pathologists help people with communication disorders.\nMy goal is to pursue a career in speech-language pathology and work with children who have speech and language difficulties."
+  },
+  {
+    "objectID": "index.html#academic-interests",
+    "href": "index.html#academic-interests",
+    "title": "Charlie McNeece",
+    "section": "Academic Interests",
+    "text": "Academic Interests\n\n\n\nLanguage Development\nI am interested in how children learn langauge and develop communication skills.\n\n\nSpeech-Language Pathology\nI want to learn more about speech and language disorders and how they are treated.\n\n\nResearch\nMy current research project compares word length and utterances between a late talker and a typically developing child."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Charlie McNeece",
+    "section": "Contact",
+    "text": "Contact\n\nOffice: University of Kentucky\nEmail: Ckmc233@uky.edu\nMy full website: charliekate24.github.io"
+  }
+]

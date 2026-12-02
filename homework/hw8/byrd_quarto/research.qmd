@@ -1,0 +1,43 @@
+---
+title: "Research"
+---
+
+## Current Project: Language Development in Children
+
+### Research Question
+
+Does a typically developing child use a greater variety of words and longer utterances than a late talker of the same age? 
+
+### Data
+
+For my project, I am comparing the language of two 30-month-old children. One child is a late talker, and the other is typically developing. My original dataset contains 600 rows. I used Python to seperate the Children's speech from the interviewer's speech. 
+
+### Preliminary Results
+
+I counted the number of different words each child used and calculated their average number of words per utterance. 
+
+| Measurement                 | Late Talker | Typically Developing Child  | 
+|-----------------------------|-------------|-----------------------------|
+| Age in months               |   30        |    30                       |
+| Number of Utterances        |   143       |    125                      |
+| Different Words             |   78        |    138                      |
+| Average Words per Utterance |   2.17      |    3.78                     |
+
+The typically developing child used more different words and longer utterances than the late talker. These results matched what I expected before starting my analysis. 
+
+::: {.note}
+One limitation of my research is that I only compared two children. The results may not be the same for other children. In the future, I would like to include more children in my research. 
+:::
+
+## Research Visualizations
+
+![Vocabulary Comparison](vocabulary.png)
+
+![Average Utterance Length Comparison](utterance.png)
+
+## Methods
+
+- Tools: Python, Pandas, Matplotlib
+- Vocabulary Comparison
+- Average Utterance Length
+- Data Visualization 
